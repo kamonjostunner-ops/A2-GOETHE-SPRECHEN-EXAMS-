@@ -41,7 +41,7 @@ export type AppScreen =
 const DEFAULT_SETTINGS: AppExamSettings = {
   appLanguage: 'en',
   themeMode: 'day',
-  colorTheme: 'goethe_classic',
+  colorTheme: 'royal_amethyst',
   fontSizeScale: 1.0,
   fontStyleName: 'Default Sans',
   a4MarginMm: 15,
@@ -328,10 +328,16 @@ export const ExamProvider: React.FC<{ children: React.ReactNode }> = ({ children
           localStorage.setItem('a2_separate_pdfs_default_v1', '1');
           localStorage.setItem('a1_exam_settings_v1', JSON.stringify(parsed));
         }
+        if (!localStorage.getItem('a2_purple_theme_default_v1')) {
+          parsed.colorTheme = 'royal_amethyst';
+          localStorage.setItem('a2_purple_theme_default_v1', '1');
+          localStorage.setItem('a1_exam_settings_v1', JSON.stringify(parsed));
+        }
         audioPlayer.setSpeed(parsed.ttsSpeed || 1.0);
         return parsed;
       }
       localStorage.setItem('a2_separate_pdfs_default_v1', '1');
+      localStorage.setItem('a2_purple_theme_default_v1', '1');
       return DEFAULT_SETTINGS;
     } catch {
       return DEFAULT_SETTINGS;

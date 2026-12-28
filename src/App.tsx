@@ -36,6 +36,9 @@ const ExamAppContent: React.FC = () => {
     // Apply font scale
     document.documentElement.style.fontSize = `${settings.fontSizeScale * 100}%`;
 
+    // Apply color theme
+    document.documentElement.dataset.colorTheme = settings.colorTheme || 'royal_amethyst';
+
     // Apply font family
     if (settings.fontStyleName.includes('Serif')) {
       document.body.style.fontFamily = "'Georgia', 'Times New Roman', serif";
@@ -45,7 +48,7 @@ const ExamAppContent: React.FC = () => {
       document.body.style.fontFamily =
         "'Plus Jakarta Sans', 'DM Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif";
     }
-  }, [settings.themeMode, settings.fontSizeScale, settings.fontStyleName]);
+  }, [settings.themeMode, settings.colorTheme, settings.fontSizeScale, settings.fontStyleName]);
 
   const renderScreen = () => {
     switch (currentScreen) {

@@ -166,7 +166,7 @@ export const ExamEditorScreen: React.FC = () => {
       )}
 
       {/* Top Header Bar */}
-      <header className="sticky top-0 z-30 border-b border-slate-200 bg-slate-900 text-white shadow-md">
+      <header className="sticky top-0 z-30 border-b border-blue-900/60 bg-blue-950 text-white shadow-md">
         <div className="flex h-1 w-full">
           <div className="w-1/3 bg-black" />
           <div className="w-1/3 bg-red-600" />

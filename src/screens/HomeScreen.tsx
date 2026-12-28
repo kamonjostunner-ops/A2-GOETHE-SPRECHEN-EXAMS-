@@ -140,11 +140,11 @@ export const HomeScreen: React.FC = () => {
   const activeCount = activeSets.length;
 
   return (
-    <div className="min-h-screen bg-slate-50 pb-28 dark:bg-slate-950 dark:text-slate-100">
+    <div className="min-h-screen bg-blue-50/40 pb-28 dark:bg-slate-950 dark:text-slate-100">
       <TopNavBar />
       <main className="mx-auto max-w-7xl px-4 pt-4 sm:px-6">
         {/* Official ÖSD A2 Hero Header */}
-        <section className="relative overflow-hidden rounded-2xl bg-gradient-to-br from-slate-950 via-blue-950 to-slate-900 p-6 sm:p-7 text-white shadow-xl border border-blue-900/50">
+        <section className="relative overflow-hidden rounded-2xl bg-gradient-to-br from-indigo-950 via-blue-900 to-blue-950 p-6 sm:p-7 text-white shadow-xl border border-blue-700/50">
           <div className="relative z-10 flex flex-col lg:flex-row lg:items-center lg:justify-between gap-6">
             <div className="max-w-2xl">
               <p className="text-[11px] font-bold uppercase tracking-[0.18em] text-amber-400">
@@ -153,7 +153,7 @@ export const HomeScreen: React.FC = () => {
               <h2 className="mt-1.5 text-2xl font-extrabold tracking-tight sm:text-3xl text-white">
                 {AppStrings.heroTitle(lang)}
               </h2>
-              <p className="mt-2.5 text-xs leading-relaxed text-slate-300 sm:text-sm">
+              <p className="mt-2.5 text-xs leading-relaxed text-blue-100 sm:text-sm">
                 {AppStrings.heroDescription(lang)}
               </p>
 
@@ -180,7 +180,7 @@ export const HomeScreen: React.FC = () => {
                 </button>
                 <button
                   onClick={() => setBatchModalModule(selectedModule)}
-                  className="flex items-center gap-2 rounded-xl border border-slate-700 bg-slate-800/80 px-3.5 py-2 text-xs font-bold text-slate-100 transition hover:bg-slate-700"
+                  className="flex items-center gap-2 rounded-xl border border-blue-700/60 bg-blue-950/60 px-3.5 py-2 text-xs font-bold text-blue-50 transition hover:bg-blue-800/80"
                 >
                   <Archive className="h-4 w-4 text-amber-400" />
                   <span>{lang === 'en' ? 'Batch Export' : 'Stapel-Export'}</span>
@@ -188,7 +188,7 @@ export const HomeScreen: React.FC = () => {
                 {activeSets[0] && (
                   <button
                     onClick={() => handleOpenDownload(activeSets[0], 'OSD_A2_SPRECHEN', 'PREVIEW')}
-                    className="flex items-center gap-2 rounded-xl border border-blue-700/70 bg-blue-900/70 px-3.5 py-2 text-xs font-bold text-white transition hover:bg-blue-800"
+                    className="flex items-center gap-2 rounded-xl border border-blue-500/70 bg-blue-800/80 px-3.5 py-2 text-xs font-bold text-white transition hover:bg-blue-700"
                   >
                     <Eye className="h-4 w-4 text-amber-300" />
                     <span>{lang === 'en' ? 'A4 Layout Preview' : 'A4-Layout-Vorschau'}</span>
@@ -196,7 +196,7 @@ export const HomeScreen: React.FC = () => {
                 )}
                 <button
                   onClick={() => navigateTo('ANSWER_KEY')}
-                  className="flex items-center gap-2 rounded-xl border border-slate-700 bg-slate-800/80 px-3.5 py-2 text-xs font-semibold text-slate-200 hover:bg-slate-700 hover:text-white"
+                  className="flex items-center gap-2 rounded-xl border border-blue-700/60 bg-blue-950/60 px-3.5 py-2 text-xs font-semibold text-blue-100 hover:bg-blue-800/80 hover:text-white"
                 >
                   <CheckCircle2 className="h-4 w-4 text-emerald-400" />
                   <span>{AppStrings.officialSolutionsTitle(lang)}</span>
@@ -466,7 +466,7 @@ export const HomeScreen: React.FC = () => {
               >
                 <div>
                   {/* Clean Editorial Header Strip */}
-                  <div className="flex items-center justify-between border-b border-blue-900/20 bg-gradient-to-r from-slate-950 via-blue-950 to-slate-900 px-4 py-2.5 text-white -mx-5 -mt-5 mb-3.5">
+                  <div className="flex items-center justify-between border-b border-blue-900/30 bg-gradient-to-r from-indigo-950 via-blue-900 to-blue-950 px-4 py-2.5 text-white -mx-5 -mt-5 mb-3.5">
                     <div className="flex items-center gap-2">
                       <span className="rounded bg-amber-400 px-2 py-0.5 text-[10px] font-black uppercase tracking-widest text-slate-950">
                         GOETHE A2

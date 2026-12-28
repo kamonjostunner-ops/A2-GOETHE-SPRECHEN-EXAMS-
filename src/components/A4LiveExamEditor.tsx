@@ -207,7 +207,7 @@ export const A4LiveExamEditor: React.FC<A4LiveExamEditorProps> = ({
   return (
     <div className="flex flex-col rounded-2xl border border-slate-200 bg-slate-200/90 shadow-xl overflow-hidden dark:border-slate-800 dark:bg-slate-950">
       {/* A4 LIVE EDITOR TOOLBAR */}
-      <div className="print:hidden sticky top-0 z-30 flex flex-wrap items-center justify-between gap-2.5 border-b border-slate-300 bg-slate-900 px-4 py-2.5 text-white shadow-md">
+      <div className="print:hidden sticky top-0 z-30 flex flex-wrap items-center justify-between gap-2.5 border-b border-blue-900/50 bg-blue-950 px-4 py-2.5 text-white shadow-md">
         {/* Left: Section Title & Module Filter */}
         <div className="flex flex-wrap items-center gap-2">
           <div className="flex items-center gap-2 mr-2">
